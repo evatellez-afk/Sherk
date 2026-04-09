@@ -1,0 +1,297 @@
+:root{
+    --Beige:#D9CAB8;
+    --Verde-Claro:#CCEA8D;
+    --Verde-Medio:#A6BC09;
+    --Verde-Oscuro:#264013; 
+    --Aguamarina:#019587;
+    --Aguamarina-Oscuro:#005148;
+    --Verde-Azul:#01415B;}
+
+html {
+  box-sizing: border-box;
+}
+*, *:before, *:after {
+  box-sizing: inherit;
+}
+
+@media (min-width: 760px) {
+  
+}
+
+.playfair-display{
+  font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;}
+
+html{ font-size: 62.5%; }
+body{ font-size: 16px;
+font-family: "Playfair Display", serif;
+background-image: linear-gradient(to top,#CCEA8D 0%,#A6BC09 100% );}
+
+
+h1{
+    text-align: center;
+    font-size: 2rem;
+    width: 3.8rem;}
+
+h1,h2,h3{text-align: center;}
+
+span{font-size: 2rem;}
+
+.titulo{
+    text-align: center;
+    font-size: 3.8rem;
+    color: var(--Verde-Oscuro);}
+
+.titulo span{ 
+    font-size: 2rem;
+    color: var(--Verde-Oscuro);}
+
+.contenedor{
+    width: 120rem;
+    margin: 0 auto;}
+
+.nav-bg{background-color: var(--Verde-Azul);}
+
+.navegacion-principal{
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;}
+
+    @media (min-width: 768px) {
+        .navegacion-principal{
+            flex-direction: row;
+            justify-content: space-between;
+        }  
+    }
+
+.navegacion-principal a{
+    color: var(--Beige);
+    text-decoration: none;}
+
+.navegacion-principal a:hover{ 
+    color: var(--Verde-Claro);
+    font-size: 2rem;
+    background-color: var(--Verde-Medio);
+    font-weight: 900;
+    padding: 1rem;
+    border-radius: 10px;
+}
+
+.hero{
+    background-image: url(../Img/Banner\ ...jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 500px;
+    position: relative;
+    margin-bottom: 2rem;
+}
+
+.contenido-hero{
+    position: absolute;
+    background-color: rgba(159, 255, 5, 0.327);
+    width: 100%;
+    height:100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.contenido-hero .ubicacion{
+    display: flex;
+    align-items: flex-end;
+}
+.contenido-hero h2{
+    color: aliceblue;
+}
+
+.contenido-hero p{
+    color:aliceblue;
+} 
+
+.boton{
+    background-color: var(--Verde-Medio);
+    color: var(--Verde-Oscuro);
+    padding: 1rem 3rem;
+    margin-top: 2rem;
+    font-size: 2rem;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: bold;
+    border-radius: .5rem;
+    width: 90%;
+    text-align: center;
+}
+
+.boton:hover{
+    background-color: #A6BC09;
+    color:#264013 ;
+}
+
+.sombra{
+    background-color:#CCEA8D;
+    padding: 2rem;
+    border-radius: 20px;
+}
+
+.Servicios{
+    display: grid;
+    grid-template-columns: 33.3% 33.3% 33.3%;
+    column-gap: 2rem;
+}
+
+.servicio{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.servicio h3{
+    color: var(--Verde-Oscuro);
+    }
+
+.servicio p{
+    line-height: 2;
+    text-align: center;
+}
+
+.servicio .icono{
+    height: 15rem;
+    width: 15rem;
+    background-color: var(--Verde-Medio);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* --- SECCIÓN PERSONAJES --- */
+.contenedor-personajes h3 {
+    text-align: center;
+    width: 100%; 
+    color: var(--Verde-Oscuro);
+    margin: 4rem 0 2rem 0; 
+    font-size: 3rem; 
+}
+
+.titulo-seccion {
+    flex-basis: 100%;
+    text-align: center;
+    color: var(--Verde-Oscuro);
+    margin-bottom: 4rem 0 2rem 0;
+    font-size: 3rem;
+}
+
+.bloque-personajes {
+    display: flex;
+    justify-content: space-around; 
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.personaje-card{
+    flex: 0 1 300px; 
+    text-align: center;
+    padding: 2rem;
+    margin-bottom: 2rem;
+}
+
+.personaje-card img {
+    width: 200px; 
+    height: 200px;
+    object-fit: cover; 
+    border-radius: 20px; 
+    border: 5px solid var(--Verde-Medio);
+    transition: transform .3s;
+}
+
+.personaje-card img:hover { transform: scale(1.05);}
+
+.personaje-card h3 {
+    color: var(--Aguamarina-Oscuro);
+    margin: 1.5rem 0 0.5rem 0;
+}
+
+.personaje-card p {
+    font-size: 1.8rem;
+    line-height: 1.5;
+}
+
+/* --- SECCIÓN MUNDO SHERK --- */
+.contenedor-escenarios {
+    max-width: 120rem; 
+    margin: 0 auto;
+    padding: 3rem 0;
+}
+
+.titulo-seccion {
+    text-align: center;
+    color: var(--Verde-Oscuro);
+    margin-bottom: 4rem;
+    flex-basis: 100%;
+}
+
+.galeria-escenarios {
+    display: flex;
+    justify-content: center; 
+    flex-wrap: wrap; 
+    gap: 5rem; 
+}
+
+.escenario {
+    text-align: center;
+    flex: 0 1 40rem; 
+}
+
+.escenario img {
+    width: 100%; 
+    height: 30rem; 
+    object-fit: cover; 
+    border-radius: 25px; 
+    border: 5px solid var(--Verde-Oscuro); 
+    transition: transform 0.3s ease-in-out; 
+    cursor: pointer;
+}
+
+.escenario img:hover {
+    transform: scale(1.1); 
+}
+
+.escenario p {
+    margin-top: 2rem;
+    font-size: 2.4rem;
+    color: var(--Verde-Oscuro);
+    font-weight: bold;
+}
+
+/* --- SECCIÓN TEORIAS --- */
+.contenedor-teorias {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr)); 
+    gap: 2rem; 
+    padding: 2rem;
+}
+
+.teoria-caja {
+    background-color: var(--Verde-Medio); 
+    padding: 2.5rem;
+    border-radius: 1.5rem;
+    text-align: center;
+    box-shadow: 0px 2px 10px rgba(0,0,0,0.1); 
+    border-bottom: 5px solid var(--Verde-Medio); 
+}
+
+.teoria-caja h3 {
+    color: var(--Aguamarina-Oscuro);
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.teoria-caja p {
+    font-size: 1.6rem;
+    line-height: 1.6;
+    color: var(--Verde-Oscuro);
+}
